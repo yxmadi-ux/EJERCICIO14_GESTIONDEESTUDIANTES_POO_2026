@@ -1,0 +1,7 @@
+com\mycompany\gestiondeestudiantes\Materia.class
+com\mycompany\gestiondeestudiantes\Estudiante.class
+com\mycompany\gestiondeestudiantes\Calificacion.class
+com\mycompany\gestiondeestudiantes\Carrera.class
+com\mycompany\gestiondeestudiantes\GestionDeEstudiantes.class
+com\mycompany\gestiondeestudiantes\EstudianteDAO.class
+com\mycompany\gestiondeestudiantes\Conexion.class
